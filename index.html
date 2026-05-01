@@ -3,220 +3,364 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Your Style – Premium fashion-forward shoes. Power in every step. Bold, aggressive, dominant streetwear sneakers for trendsetters.">
-  <title>Your Style | OWN THE STREETS</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Your Style — Timeless craftsmanship for confident individuals. Premium leather shoes, luxury loafers, and exclusive limited editions. Step into confidence.">
+  <title>Your Style — Step Into Confidence</title>
+  <link rel="stylesheet" href="index.css">
 </head>
 <body>
 
-  <!-- Loader -->
-  <div class="loader-wrapper" id="loader">
-    <div class="loader-brand">Your Style</div>
-    <div class="loader-bar-track">
-      <div class="loader-bar"></div>
-    </div>
-  </div>
-
-  <!-- Custom Cursor -->
-  <div class="cursor-dot" id="cursorDot"></div>
-  <div class="cursor-ring" id="cursorRing"></div>
-
-  <!-- Navigation -->
+  <!-- ===== NAVBAR ===== -->
   <nav class="navbar" id="navbar">
-    <a href="#" class="nav-logo">Your Style</a>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#home">Home</a></li>
-      <li><a href="#featured">Collection</a></li>
-      <li><a href="#why-us">About</a></li>
-      <li><a href="#cta">Contact</a></li>
-    </ul>
-    <div class="nav-actions">
-      <button class="dark-toggle" id="darkToggle" aria-label="Toggle dark mode">☾</button>
-      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
+    <div class="container">
+      <a href="index.html" class="nav-logo">YOUR <span>STYLE</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="product.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#vip-club">VIP Club</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
     </div>
   </nav>
 
-  <!-- Hero Section -->
-  <section class="hero" id="home">
-    <div class="hero-bg"></div>
-    <div class="hero-particles" id="heroParticles"></div>
-    <div class="hero-glow"></div>
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="images/hero-shoes.png" alt="Premium leather shoes" id="heroBg">
+    </div>
+    <div class="hero-spotlight"></div>
+    <div class="hero-overlay"></div>
     <div class="hero-content">
-      <span class="hero-badge">Premium Collection 2026</span>
-      <h1 class="hero-title">
-        OWN THE<br><span class="gold-text">STREETS.</span>
-      </h1>
-      <p class="hero-subtitle">Your Style — Power in Every Step.</p>
-      <a href="#featured" class="btn-primary" id="heroBtn">Shop Now</a>
+      <p class="hero-label">Premium Leather Collection 2026</p>
+      <h1 class="shimmer">Step Into<br>Timeless Elegance</h1>
+      <p class="hero-subtitle">Crafted for presence. Designed for legacy.</p>
+      <a href="#collection" class="btn btn-primary">Explore Collection</a>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
     </div>
   </section>
 
-  <!-- Featured Shoes Section -->
-  <section class="featured" id="featured">
-    <div class="section-header reveal">
-      <span class="section-tag">// Exclusive Drops</span>
-      <h2 class="section-title">Featured Collection</h2>
-      <div class="section-divider"></div>
-    </div>
-    <div class="shoes-grid">
+  <!-- ===== SIGNATURE COLLECTION ===== -->
+  <section class="collection section-pad" id="collection">
+    <div class="container" style="text-align:center;">
+      <p class="section-label reveal">The Collection</p>
+      <h2 class="section-title reveal">Signature Collection</h2>
+      <div class="gold-divider reveal"></div>
+      <p class="section-subtitle reveal">Each pair tells a story of meticulous craftsmanship, premium materials, and timeless design.</p>
 
-      <div class="shoe-card reveal" data-shoe="0">
-        <div class="shoe-image">
-          <span class="shoe-tag">New</span>
-          <img src="images/shoe1.png" alt="Shadow King Sneaker" loading="lazy">
+      <div class="collection-grid">
+        <!-- Card 1 -->
+        <div class="product-card reveal" data-product="executive">
+          <div class="product-card-img">
+            <img src="images/executive-formal.png" alt="Executive Formal Shoes">
+            <div class="product-card-overlay"></div>
+            <button class="quick-view-btn" onclick="openModal('executive')">Quick View</button>
+          </div>
+          <div class="product-card-info">
+            <h3>Executive Formal</h3>
+            <p class="product-desc">Hand-finished Oxford for the modern leader</p>
+            <p class="product-price">$485</p>
+          </div>
         </div>
-        <div class="shoe-info">
-          <h3 class="shoe-name">Shadow King</h3>
-          <p class="shoe-category">High-Top Streetwear</p>
-          <div class="shoe-bottom">
-            <span class="shoe-price">$249</span>
-            <button class="shoe-buy" data-shoe="0">Buy Now</button>
+
+        <!-- Card 2 -->
+        <div class="product-card reveal" data-product="loafer">
+          <div class="product-card-img">
+            <img src="images/luxury-loafers.png" alt="Luxury Loafers">
+            <div class="product-card-overlay"></div>
+            <button class="quick-view-btn" onclick="openModal('loafer')">Quick View</button>
+          </div>
+          <div class="product-card-info">
+            <h3>Luxury Loafers</h3>
+            <p class="product-desc">Effortless sophistication in Italian leather</p>
+            <p class="product-price">$395</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="product-card reveal" data-product="sneaker">
+          <div class="product-card-img">
+            <img src="images/premium-sneakers.png" alt="Premium Sneakers">
+            <div class="product-card-overlay"></div>
+            <button class="quick-view-btn" onclick="openModal('sneaker')">Quick View</button>
+          </div>
+          <div class="product-card-info">
+            <h3>Premium Sneakers</h3>
+            <p class="product-desc">Where luxury meets everyday performance</p>
+            <p class="product-price">$345</p>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="product-card reveal" data-product="wedding">
+          <div class="product-card-img">
+            <img src="images/wedding-shoes.png" alt="Wedding Collection">
+            <div class="product-card-overlay"></div>
+            <button class="quick-view-btn" onclick="openModal('wedding')">Quick View</button>
+          </div>
+          <div class="product-card-info">
+            <h3>Wedding Collection</h3>
+            <p class="product-desc">Patent leather perfection for your finest day</p>
+            <p class="product-price">$525</p>
           </div>
         </div>
       </div>
-
-      <div class="shoe-card reveal" data-shoe="1">
-        <div class="shoe-image">
-          <span class="shoe-tag">Hot</span>
-          <img src="images/shoe2.png" alt="Night Runner Sneaker" loading="lazy">
-        </div>
-        <div class="shoe-info">
-          <h3 class="shoe-name">Night Runner</h3>
-          <p class="shoe-category">Performance Elite</p>
-          <div class="shoe-bottom">
-            <span class="shoe-price">$199</span>
-            <button class="shoe-buy" data-shoe="1">Buy Now</button>
-          </div>
-        </div>
-      </div>
-
-      <div class="shoe-card reveal" data-shoe="2">
-        <div class="shoe-image">
-          <span class="shoe-tag">Limited</span>
-          <img src="images/shoe3.png" alt="Gold Rush Sneaker" loading="lazy">
-        </div>
-        <div class="shoe-info">
-          <h3 class="shoe-name">Gold Rush</h3>
-          <p class="shoe-category">Luxury Edition</p>
-          <div class="shoe-bottom">
-            <span class="shoe-price">$329</span>
-            <button class="shoe-buy" data-shoe="2">Buy Now</button>
-          </div>
-        </div>
-      </div>
-
-      <div class="shoe-card reveal" data-shoe="3">
-        <div class="shoe-image">
-          <span class="shoe-tag">Exclusive</span>
-          <img src="images/shoe4.png" alt="Royal Stride Sneaker" loading="lazy">
-        </div>
-        <div class="shoe-info">
-          <h3 class="shoe-name">Royal Stride</h3>
-          <p class="shoe-category">Premium Signature</p>
-          <div class="shoe-bottom">
-            <span class="shoe-price">$289</span>
-            <button class="shoe-buy" data-shoe="3">Buy Now</button>
-          </div>
-        </div>
-      </div>
-
     </div>
   </section>
 
-  <!-- Why Choose Us -->
-  <section class="why-us" id="why-us">
-    <div class="section-header reveal">
-      <span class="section-tag">// The Difference</span>
-      <h2 class="section-title">Why Choose Your Style</h2>
-      <div class="section-divider"></div>
-    </div>
-    <div class="features-grid">
-
-      <div class="feature-card reveal">
-        <div class="feature-icon">◆</div>
-        <h3 class="feature-title">Quality</h3>
-        <p class="feature-desc">Crafted from premium materials with uncompromising attention to every detail. Built to last, designed to dominate.</p>
-      </div>
-
-      <div class="feature-card reveal">
-        <div class="feature-icon">⬡</div>
-        <h3 class="feature-title">Comfort</h3>
-        <p class="feature-desc">Engineered with next-gen cushioning technology. All-day comfort that keeps you moving without limits.</p>
-      </div>
-
-      <div class="feature-card reveal">
-        <div class="feature-icon">⬢</div>
-        <h3 class="feature-title">Dominance</h3>
-        <p class="feature-desc">When you walk in, heads turn. Our designs command respect and exude raw, unapologetic power.</p>
-      </div>
-
-      <div class="feature-card reveal">
-        <div class="feature-icon">✦</div>
-        <h3 class="feature-title">Style</h3>
-        <p class="feature-desc">Where luxury meets the streets. Every pair is a statement — bold, aggressive, and unmistakably yours.</p>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- CTA Banner -->
-  <section class="cta-banner" id="cta">
-    <div class="cta-content reveal">
-      <h2 class="cta-title">STEP UP OR<br><span class="gold-text">STEP OUT.</span></h2>
-      <p class="cta-subtitle">Don't follow the crowd. Lead it.</p>
-      <a href="#featured" class="btn-primary cta-btn">Shop The Collection</a>
-    </div>
-  </section>
-
-  <!-- Product Quick-View Modal -->
-  <div class="modal-overlay" id="modalOverlay">
-    <div class="modal">
-      <button class="modal-close" id="modalClose">✕</button>
-      <div class="modal-image">
-        <img src="" alt="Product" id="modalImage">
-      </div>
-      <div class="modal-body">
-        <h2 class="modal-name" id="modalName"></h2>
-        <p class="modal-cat" id="modalCat"></p>
-        <p class="modal-price" id="modalPrice"></p>
-        <p class="modal-desc" id="modalDesc"></p>
-        <div class="modal-actions">
-          <button class="btn-primary cta-btn">Add to Cart</button>
-          <button class="btn-outline">View Details</button>
+  <!-- ===== CRAFTSMANSHIP ===== -->
+  <section class="craftsmanship section-pad" id="craftsmanship">
+    <div class="container">
+      <div class="craft-grid">
+        <div class="craft-image reveal-left">
+          <img src="images/craftsmanship.png" alt="Artisan hand-stitching leather shoe">
+        </div>
+        <div class="craft-text reveal-right">
+          <p class="section-label">The Art of</p>
+          <h3>Exceptional Craftsmanship</h3>
+          <div class="gold-divider" style="margin-left:0;"></div>
+          <p>Every pair of Your Style shoes is a testament to the human hand — painstakingly shaped by master artisans who have dedicated decades to perfecting their craft. We source only the finest Italian leather, ensuring each step you take carries the weight of authenticity.</p>
+          <div class="craft-features">
+            <div class="craft-feature">
+              <div class="icon">✦</div>
+              <span>Hand-Stitched Italian Leather</span>
+            </div>
+            <div class="craft-feature">
+              <div class="icon">✦</div>
+              <span>Precision Sole Engineering</span>
+            </div>
+            <div class="craft-feature">
+              <div class="icon">✦</div>
+              <span>Long-Lasting Durability</span>
+            </div>
+            <div class="craft-feature">
+              <div class="icon">✦</div>
+              <span>Comfort-Focused Structure</span>
+            </div>
+          </div>
         </div>
       </div>
     </div>
-  </div>
+  </section>
 
-  <!-- Footer -->
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials section-pad" id="testimonials">
+    <div class="container" style="text-align:center;">
+      <p class="section-label reveal">Voices of Confidence</p>
+      <h2 class="section-title reveal">What Our Clients Say</h2>
+      <div class="gold-divider reveal"></div>
+
+      <div class="testimonial-slider reveal">
+        <div class="testimonial-track" id="testimonialTrack">
+          <!-- Slide 1 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-stars">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+            <p class="testimonial-quote">"The moment I slipped them on, I understood what luxury feels like. These aren't just shoes — they're a statement."</p>
+            <p class="testimonial-author">Alexander Chen</p>
+            <p class="testimonial-title">CEO, Meridian Capital</p>
+          </div>
+          <!-- Slide 2 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-stars">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+            <p class="testimonial-quote">"Impeccable craftsmanship and attention to detail. Your Style has redefined what I expect from premium footwear."</p>
+            <p class="testimonial-author">Victoria Laurent</p>
+            <p class="testimonial-title">Creative Director, Atelier VI</p>
+          </div>
+          <!-- Slide 3 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-stars">
+              <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+            </div>
+            <p class="testimonial-quote">"From the packaging to the last stitch — every detail speaks volumes. Confident, refined, and absolutely timeless."</p>
+            <p class="testimonial-author">Marcus Williams</p>
+            <p class="testimonial-title">Fashion Editor, Prestige Magazine</p>
+          </div>
+        </div>
+        <div class="testimonial-dots" id="testimonialDots">
+          <span class="dot active" data-slide="0"></span>
+          <span class="dot" data-slide="1"></span>
+          <span class="dot" data-slide="2"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LIMITED EDITION ===== -->
+  <section class="limited-edition section-pad" id="limited">
+    <div class="container">
+      <div class="limited-grid">
+        <div class="limited-image reveal-left">
+          <img src="images/limited-edition.png" alt="Limited Edition shoe">
+          <div class="limited-badge">Limited Edition</div>
+        </div>
+        <div class="limited-text reveal-right">
+          <p class="section-label">Exclusive Release</p>
+          <h3 class="shimmer">The Sovereign Collection</h3>
+          <p>Only 200 pairs will ever exist. Hand-numbered with gold accents and premium calfskin leather. A collector's masterpiece crafted for those who demand the extraordinary.</p>
+          <div class="countdown" id="countdown">
+            <div class="countdown-block"><span class="number" id="cdDays">00</span><span class="label">Days</span></div>
+            <div class="countdown-block"><span class="number" id="cdHours">00</span><span class="label">Hours</span></div>
+            <div class="countdown-block"><span class="number" id="cdMins">00</span><span class="label">Minutes</span></div>
+            <div class="countdown-block"><span class="number" id="cdSecs">00</span><span class="label">Seconds</span></div>
+          </div>
+          <a href="product.html" class="btn btn-primary">Reserve Your Pair</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PACKAGING ===== -->
+  <section class="packaging section-pad" id="packaging">
+    <div class="container">
+      <div class="packaging-grid">
+        <div class="packaging-text reveal-left">
+          <p class="section-label">The Experience</p>
+          <h3>Unboxing Perfection</h3>
+          <div class="gold-divider" style="margin-left:0;"></div>
+          <p>Every Your Style purchase is a curated experience. From the moment you touch the box, you know you're holding something extraordinary.</p>
+          <div class="packaging-features">
+            <div class="packaging-feature">
+              <span class="pf-icon">◆</span>
+              <span>Matte Black Rigid Box with Magnetic Closure</span>
+            </div>
+            <div class="packaging-feature">
+              <span class="pf-icon">◆</span>
+              <span>Gold Embossed Logo & Premium Finish</span>
+            </div>
+            <div class="packaging-feature">
+              <span class="pf-icon">◆</span>
+              <span>Velvet Dust Bag for Protection</span>
+            </div>
+            <div class="packaging-feature">
+              <span class="pf-icon">◆</span>
+              <span>Premium Leather Care Booklet</span>
+            </div>
+            <div class="packaging-feature">
+              <span class="pf-icon">◆</span>
+              <span>Certificate of Authenticity</span>
+            </div>
+          </div>
+        </div>
+        <div class="packaging-image reveal-right">
+          <img src="images/packaging.png" alt="Luxury shoe packaging">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VIP CLUB ===== -->
+  <section class="vip-club section-pad" id="vip-club">
+    <div class="container">
+      <div class="vip-content reveal">
+        <p class="section-label">Exclusive Access</p>
+        <h2 class="shimmer">Join the Inner Circle</h2>
+        <div class="gold-divider"></div>
+        <p>Be the first to access limited drops, exclusive collections, and VIP-only events. Your journey to extraordinary style begins here.</p>
+        <form class="vip-form" onsubmit="event.preventDefault(); alert('Welcome to the Inner Circle.');">
+          <input type="email" placeholder="Enter your email address" required>
+          <button type="submit">Join Now</button>
+        </form>
+        <div class="vip-perks">
+          <div class="vip-perk"><span>✦</span> Early Access</div>
+          <div class="vip-perk"><span>✦</span> Exclusive Drops</div>
+          <div class="vip-perk"><span>✦</span> VIP Events</div>
+          <div class="vip-perk"><span>✦</span> Member Pricing</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
   <footer class="footer">
-    <div class="footer-content">
-      <div class="footer-logo">Your Style</div>
-      <p class="footer-copy">&copy; 2026 Your Style. All rights reserved.</p>
-      <div class="footer-socials">
-        <a href="#" class="social-icon" aria-label="Instagram">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-        </a>
-        <a href="#" class="social-icon" aria-label="Twitter">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
-        </a>
-        <a href="#" class="social-icon" aria-label="YouTube">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.43z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
-        </a>
-        <a href="#" class="social-icon" aria-label="Facebook">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
-        </a>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">YOUR <span>STYLE</span></a>
+          <p>Timeless craftsmanship for confident individuals. Every pair is a promise of excellence.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Collections</h4>
+          <a href="product.html">Executive Formal</a>
+          <a href="product.html">Luxury Loafers</a>
+          <a href="product.html">Premium Sneakers</a>
+          <a href="product.html">Wedding Collection</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="about.html">About Us</a>
+          <a href="#">Craftsmanship</a>
+          <a href="#">Sustainability</a>
+          <a href="#">Careers</a>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <a href="#">Contact Us</a>
+          <a href="#">Size Guide</a>
+          <a href="#">Shipping & Returns</a>
+          <a href="#">Care Guide</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Your Style. All rights reserved. Crafted with precision.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Twitter">TW</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Pinterest">PN</a>
+        </div>
       </div>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <!-- ===== QUICK VIEW MODAL ===== -->
+  <div class="modal-overlay" id="quickViewModal">
+    <div class="modal">
+      <div class="modal-image">
+        <button class="modal-close" onclick="closeModal()">&times;</button>
+        <img src="" alt="" id="modalImage">
+      </div>
+      <div class="modal-details">
+        <p class="modal-category" id="modalCategory"></p>
+        <h2 id="modalTitle"></h2>
+        <p class="modal-tagline" id="modalTagline"></p>
+        <p class="modal-description" id="modalDesc"></p>
+        <p class="modal-price" id="modalPrice"></p>
+        <ul class="modal-features" id="modalFeatures"></ul>
+        <a href="product.html" class="btn btn-primary" style="text-align:center;">View Full Details</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== CHATBOT ===== -->
+  <button class="chatbot-toggle" id="chatbotToggle" aria-label="Open Chat">
+    <span class="chat-icon">💬</span>
+  </button>
+
+  <div class="chatbot-container" id="chatbotContainer">
+    <div class="chatbot-header">
+      <h3>Style Assistant</h3>
+      <button class="chatbot-close" id="chatbotClose">&times;</button>
+    </div>
+    <div class="chatbot-body">
+      <iframe
+          src="https://www.chatbase.co/chatbot-iframe/pfdmivmp2nd6uQWG8FNld"
+          width="100%"
+          style="height: 100%; min-height: 700px"
+          frameborder="0"
+          allow="microphone"
+      ></iframe>
+    </div>
+  </div>
+
+  <script src="script (1).js"></script>
 </body>
 </html>
